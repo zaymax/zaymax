@@ -1,45 +1,36 @@
-### Hi there <a href="https://github.com/zaymax"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="5%"></a>
+# Maksim Zaytsev
 
-I'm Max, Full-stack Developer.
+I'm a **full-stack developer** based in Prague with 10+ years of experience building web applications. I care about clear data models, fast pages, and code the next person can read.
 
-<h3>Languages and Tools:</h3>
-<p>
-  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&logo=react&logoColor=white" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="Sass" src="https://img.shields.io/badge/-Sass-CC6699?style=flat-square&logo=sass&logoColor=white" />
-  <img alt="Styled Components" src="https://img.shields.io/badge/-Styled_Components-db7092?style=flat-square&logo=styled-components&logoColor=white" />
-  <img alt="Prettier" src="https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=white" />
-  <img alt="Npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
-  <img alt="Html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="Webpack" src="https://img.shields.io/badge/-Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=white" /> 
-  <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
-  <img alt="Github actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
-  <img alt="Google Cloud Platform" src="https://img.shields.io/badge/-Google_Cloud_Platform-1a73e8?style=flat-square&logo=google-cloud&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img alt="Heroku" src="https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku&logoColor=white" />
-  <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=flat-square&logo=mongodb&logoColor=white" />
-  <img alt="Nodejs" src="https://img.shields.io/badge/-Nodejs-43853d?style=flat-square&logo=Node.js&logoColor=white" />
-  <img alt="Redux" src="https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white" />
-</p>
+## Experience
 
-:computer: &nbsp;Connect with me on **[LinkedIn]**
+**Senior Frontend Developer at [Protank Dynamics](https://www.protank.cz)** · 2019–present
 
+I'm a core contributor to the React frontend of **PD3**, a logistics platform for waste collection fleets. I build shared UI components and work with the backend team on OpenAPI contracts. I also write skills that help AI agents work in our monorepo.
 
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=zaymax.zaymax)
+**Freelance Full-stack Developer** · 2016–present
 
-<!--
-**zaymax/zaymax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I've built websites and web apps for small businesses, handling everything from design to hosting. Since 2019, my independent work has focused mainly on my own products and tools.
 
-Here are some ideas to get you started:
+## Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Focus | Technologies and tools |
+| --- | --- |
+| Core | TypeScript, React, MobX, Next.js, Node.js, Sass, Tailwind CSS |
+| Also comfortable with | PostgreSQL, Prisma, Webpack, Jest, Storybook, Docker, Azure DevOps, Telegram Bot API |
+| Learning | C# / .NET, Swift, Three.js, MCP, agent skills |
 
-[linkedin]: https://www.linkedin.com/in/zaytsevcz/ "Maksim Zaytsev LinkedIn"
+## Selected projects
+
+- **[Moonst3ad.com](https://moonst3ad.com)** — A Twitch community site with a 3D lobby. Viewers redeem channel points for coins they can use in auctions and predictions.
+- **[Migra.cz](https://www.migra.cz)** — A community platform where Russian speakers in Czechia discuss housing and jobs, post classifieds, and find local services.
+- **[XiloOVR](https://github.com/zaymax/XiloOVR)** *(in development)* — An open-source SteamVR overlay written in C# that puts an ExfilZone loot checklist and live chat from Twitch and YouTube on your wrist.
+- **[7pace MCP Server](https://github.com/zaymax/7pace-mcp-server)** *(fork of [turnono/7pace-mcp-server](https://github.com/turnono/7pace-mcp-server))* — I fixed a bug that displayed 15 minutes as 15 hours and added start times so AI agents can log consecutive entries in 7pace Timetracker.
+- **[BAD HABITS Lounge](https://badhabitslounge.ru)** *(client work)* — A single-page Astro site for five lounge bars in Novosibirsk, with scroll-driven animations built with GSAP.
+- **[DejFakturu](https://www.zaytsev.cz/en/projects/dejfakturu)** *(in development)* — A working invoicing prototype for Czech freelancers and small businesses. The web, desktop, and mobile apps share a common core with a Telegram bot.
+
+[Project write-ups](https://www.zaytsev.cz/en/projects)
+
+## Contact
+
+[maksim@zaytsev.cz](mailto:maksim@zaytsev.cz) · [Telegram](https://t.me/zaytsev) · [LinkedIn](https://www.linkedin.com/in/zaytsevcz/) · [Website](https://www.zaytsev.cz/en)
